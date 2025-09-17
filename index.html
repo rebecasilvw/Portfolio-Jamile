@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio</title>
+    <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+    <header>
+      <nav class="navegação-principal">
+         <div class="nav-titulo">   
+            <h1>Portfólio</h1>    
+         </div>
+         <div class="nav-links">
+            <ul class="navegação">    
+             <li class="nav-list"><a href="#sobre">Sobre</a></li>   
+             <li class="nav-list"><a href="#habilidades">Habilidades</a></li>   
+             <li class="nav-list"><a href="#projetos">Projetos</a></li>   
+             <li class="nav-list"><a href="#contato">Contato</a></li>   
+            </ul>    
+          </div>  
+      </nav>            
+    </header>        
+
+    <section id="sobre" class="sobre"> 
+        <div class="sobre-mim">  
+            <img src="assets/img/FotodePerfil.webp" class="foto" alt="Foto de perfil">
+
+            <h2 class="titulo-nome">Jamile Rodrigues Bastos</h2>
+            <p class="p-perfil">Sou uma dev iniciante e aluna da infinity school, busco aprimorar minhas habilidades em Front-end e Back-end.</p>
+        </div>  
+    </section>
+    
+    <section id="habilidades" class="lista-habilidades">
+        <div class="titulo-h">
+            <h2 class="titulo-habilidades">Habilidades</h2>
+        </div>
+        <div class="habilidades">
+            <ul class="habilidade-lista">
+                <li class="item-habilidade">HTML</li>
+                <li class="item-habilidade">CSS</li>
+                <li class="item-habilidade">JavaScript</li>
+                <li class="item-habilidade">Python</li>
+                <li class="item-habilidade">Informática Básica</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projetos" class="projetos">
+        <h2 class="titulo-projeto">Projeto</h2>
+
+        <div class="caixa">
+            <p class="p-projeto">Deseja ver meus projetos? Acessem meu perfil do <a href="https://github.com/jamilebastos" target="_blank">Github</a></p>
+        </div>
+    </section>
+
+
+    <section id="contato" class="meu-contato">
+        <div class="contato">
+            <h2 class="titulo-contato">Contato</h2>
+            <p class="p-contato">Quer fazer contato? Me envie uma mensagem.</p>
+            <form action="/submit" method="post" class="formulario">
+
+        <div class="nome">
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+        </div>
+
+        <div class="email">
+                <input type="email" id="email" name="email" placeholder="Digite seu email" required>
+        </div>
+
+        <div class="mensagem">
+                <textarea id="mensagem" name="mensagem" placeholder="Digite sua mensagem..." required></textarea>
+            
+        </div>
+                <button id="botão" type="submit">Enviar</button>
+            </form>
+    </section>
+   
+    <footer>
+        <p class="rodape">© 2025 Jamile Rodrigues Bastos.</p>
+    </footer>
+</body>
+</html>
